@@ -1,0 +1,30 @@
+
+{
+  "login_users": [
+    {
+      "test_id": "TC_LOGIN_001",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected_status": "success"
+    },
+    {
+      "test_id": "TC_LOGIN_002",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_status": "failure",
+      "expected_error": "Epic sadface: Sorry, this user has been locked out."
+    },
+    {
+      "test_id": "TC_LOGIN_003",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expected_status": "success"
+    },
+    {
+      "test_id": "TC_LOGIN_004",
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "expected_status": "success"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+{
+    "valid_credentials": {
+        "username": "emilys",
+        "password": "emilyspass"
+    },
+    "invalid_credentials": {
+        "username": "emilys",
+        "password": "wrongpassword"
+    },
+    "missing_username": {
+        "password": "emilyspass"
+    },
+    "missing_password": {
+        "username": "emilys"
+    }
+}

@@ -1,0 +1,16 @@
+
+application:
+  name: ShopEase
+  base_url: "https://www.saucedemo.com/"
+
+execution:
+  browser: chromium
+  engine: playwright
+  headless: false
+  timeout: 15
+
+selenium:
+  browser: chrome
+
+playwright:
+  browser: chromium

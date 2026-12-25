@@ -1,0 +1,54 @@
+
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "User Address Schema",
+    "type": "object",
+    "properties": {
+        "address": {
+            "type": "string",
+            "minLength": 1
+        },
+        "city": {
+            "type": "string",
+            "minLength": 1
+        },
+        "state": {
+            "type": "string",
+            "minLength": 1
+        },
+        "stateCode": {
+            "type": "string"
+        },
+        "postalCode": {
+            "type": "string",
+            "minLength": 1
+        },
+        "country": {
+            "type": "string",
+            "minLength": 1
+        },
+        "coordinates": {
+            "type": "object",
+            "properties": {
+                "lat": {
+                    "type": "number"
+                },
+                "lng": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "lat",
+                "lng"
+            ]
+        }
+    },
+    "required": [
+        "address",
+        "city",
+        "state",
+        "postalCode",
+        "country"
+    ],
+    "additionalProperties": true
+}

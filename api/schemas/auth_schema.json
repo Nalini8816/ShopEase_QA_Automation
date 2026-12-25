@@ -1,0 +1,48 @@
+
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Authentication Response Schema",
+    "type": "object",
+    "properties": {
+        "accessToken": {
+            "type": "string",
+            "minLength": 1
+        },
+        "refreshToken": {
+            "type": "string",
+            "minLength": 1
+        },
+        "id": {
+            "type": "integer"
+        },
+        "username": {
+            "type": "string"
+        },
+        "email": {
+            "type": "string",
+            "format": "email"
+        },
+        "firstName": {
+            "type": "string"
+        },
+        "lastName": {
+            "type": "string"
+        },
+        "gender": {
+            "type": "string"
+        },
+        "image": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "accessToken",
+        "refreshToken",
+        "id",
+        "username",
+        "email",
+        "firstName",
+        "lastName"
+    ],
+    "additionalProperties": true
+}
