@@ -1,16 +1,18 @@
-
+﻿
 pipeline {
     agent any
 
     stages {
-
         stage('Install Python Dependencies') {
             steps {
                 bat '''
+                    "C:\\Users\\nalin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" --version
+
                     if not exist .venv (
-                        python -m venv .venv
+                        "C:\\Users\\nalin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m venv .venv
                     )
 
+                    .venv\\Scripts\\python.exe -m pip install --upgrade pip
                     .venv\\Scripts\\python.exe -m pip install -r requirements.txt
                 '''
             }
@@ -31,6 +33,8 @@ pipeline {
 
     post {
         always {
+            echo 'Publishing test reports...'
+
             junit allowEmptyResults: true,
                   testResults: 'reports/jenkins-results.xml'
 
