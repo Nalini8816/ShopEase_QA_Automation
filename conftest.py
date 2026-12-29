@@ -19,13 +19,7 @@ def pytest_addoption(parser):
         help="Automation engine: selenium or playwright"
     )
 
-    parser.addoption(
-        "--browser",
-        action="store",
-        default=None,
-        help="Browser selection"
-    )
-
+    
     parser.addoption(
         "--headless",
         action="store_true",
