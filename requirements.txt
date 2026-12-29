@@ -5,3 +5,4 @@ allure-pytest
 requests
 selenium
 playwright
+PyYAML
