@@ -1,7 +1,10 @@
 
 # ShopEase QA Automation Framework
 
+![API Regression Tests](https://github.com/Nalini8816/ShopEase_QA_Automation/actions/workflows/api-regression.yml/badge.svg)
+
 A Python-based QA automation portfolio project demonstrating API testing, UI automation, reusable framework design, and CI/CD integration using Jenkins.
+
 
 ## Project Overview
 
@@ -26,7 +29,7 @@ The framework is designed to support:
 | API Validation | JSON Schema |
 | Configuration | YAML, Properties |
 | Reporting | Allure, PyTest HTML |
-| CI/CD | Jenkins |
+| CI/CD | Jenkins, GitHub Actions |
 | Version Control | Git, GitHub |
 | IDE | Visual Studio Code |
 
